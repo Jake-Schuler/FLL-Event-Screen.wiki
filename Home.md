@@ -3,7 +3,7 @@ This wiki describes how to install and use the FLL Event Screen software.
 
 # Prerequisites
 - [Google Sheet in the format of this file](https://github.com/Jake-Schuler/FLL-Event-Screen/blob/main/misc/example.csv) shared with a Google Service Account
-- Google Service Account with viewer access to Google Sheet
+- [Google Service Account](https://github.com/Jake-Schuler/FLL-Event-Screen/wiki/How-to-create-a-Google-Service-Account) with viewer access to Google Sheet
 
 # Installation
 1. Download the latest version of the Event Screen from the [Releases page](https://github.com/Jake-Schuler/FLL-Event-Screen/releases)
