@@ -11,3 +11,4 @@ This wiki describes how to install and use the FLL Event Screen software.
 3. Add the Google Service Account credentials into directory named `credentials.json`
 4. Copy this [`.env`](https://github.com/Jake-Schuler/FLL-Event-Screen/blob/main/misc/example.env) file into your directory but edit for your event
 5. Place your logo into a folder named static and the logo should be named logo.png
+6. Run the program and go to [localhost:8080](http://localhost:8080) for the control page and [localhost:8080/screen](http://localhost:8080/screen) for the alpha channel screen
