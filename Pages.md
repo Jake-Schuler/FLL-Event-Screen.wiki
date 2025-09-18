@@ -1,4 +1,5 @@
 # All the available pages/endpoints
 - `/` home page and control point
+- `/?view=timer` timer control
 - `/screen` main audience display screen
-- `/screen?view=queue` a queue screen to put near the tables or around the competition
+- `/screen?view=table` a screen to put near the tables it shows queue and current match time
